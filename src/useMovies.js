@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const KEY = "f84fc31d";
+const KEY = "3e7e9c7";
 
 export function useMovies(query) {
   const [movies, setMovies] = useState([]);
